@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://arjunvd.vercel.app"><img src="https://img.shields.io/badge/Portfolio-arjunvd.vercel.app-7cf2c8?style=flat&logo=vercel&logoColor=black" alt="Portfolio"/></a>
+  <a href="https://arjunvd.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-arjunvd.is--a.dev-7cf2c8?style=flat&logo=vercel&logoColor=black" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/arjunvdevaraj/"><img src="https://img.shields.io/badge/LinkedIn-arjunvdevaraj-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:arjunamb96@gmail.com"><img src="https://img.shields.io/badge/Email-arjunamb96%40gmail.com-b4a1ff?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
@@ -16,7 +16,7 @@
 
 I build performant, scalable web applications with **Laravel, PHP, Vue.js, Nuxt and TypeScript**, and I've been doing it professionally for **8+ years**. I'm strong on both sides of the stack: Laravel REST APIs, MySQL and PostgreSQL on the backend, and API-driven, headless Vue/Nuxt apps on the frontend. I own complex features end to end, care about performance, accessibility, SEO and security, and enjoy mentoring developers.
 
-🌐 **Portfolio:** [arjunvd.vercel.app](https://arjunvd.vercel.app)
+🌐 **Portfolio:** [arjunvd.is-a.dev](https://arjunvd.is-a.dev)
 
 ### 🔭 Right now
 
@@ -49,7 +49,7 @@ I build performant, scalable web applications with **Laravel, PHP, Vue.js, Nuxt 
 | **MyLeaseAudit** | Lease-agreement audit platform for QLoop (South Africa) | Nuxt 2, Vue 2, Laravel, MySQL |
 | **Enterprise AppForms** | Multi-tenant app-building platform | Vue.js, .NET MVC, SQL Server |
 
-Most of my work is client code, so it's private. Case studies are on [my portfolio](https://arjunvd.vercel.app/#work).
+Most of my work is client code, so it's private. Case studies are on [my portfolio](https://arjunvd.is-a.dev/#work).
 
 ### 📈 Path so far
 
